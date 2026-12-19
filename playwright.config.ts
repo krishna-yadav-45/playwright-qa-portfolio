@@ -19,7 +19,13 @@ export default defineConfig({
     video: 'retain-on-failure',
   },
   projects: [
-    { name: 'ui-chromium', testDir: './tests/ui', use: { ...devices['Desktop Chrome'] } },
+    { name: 'setup', testDir: './tests/setup', testMatch: /auth\.setup\.ts/ },
+    {
+      name: 'ui-chromium',
+      testDir: './tests/ui',
+      dependencies: ['setup'],
+      use: { ...devices['Desktop Chrome'], storageState: '.auth/user.json' },
+    },
     { name: 'api', testDir: './tests/api', use: { baseURL: process.env.API_URL } },
   ],
 });

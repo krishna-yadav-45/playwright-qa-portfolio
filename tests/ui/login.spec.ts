@@ -1,5 +1,6 @@
 import { test } from '../../fixtures/pages.fixture';
 import { validUser, negativeLoginCases } from '../../test-data/users';
+test.use({ storageState: { cookies: [], origins: [] } });
 
 test.describe('Login', () => {
   test.beforeEach(async ({ loginPage }) => {
