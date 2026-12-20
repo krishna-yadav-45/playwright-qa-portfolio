@@ -26,6 +26,13 @@ export default defineConfig({
       dependencies: ['setup'],
       use: { ...devices['Desktop Chrome'], storageState: '.auth/user.json' },
     },
-    { name: 'api', testDir: './tests/api', use: { baseURL: process.env.API_URL } },
+    {
+      name: 'api',
+      testDir: './tests/api',
+      use: {
+        baseURL: process.env.API_URL,
+        extraHTTPHeaders: { Accept: 'application/json' },
+      },
+    },
   ],
 });
