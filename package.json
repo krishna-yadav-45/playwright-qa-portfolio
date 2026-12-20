@@ -1,7 +1,7 @@
 {
   "name": "playwright-qa-portfolio",
   "version": "1.0.0",
-  "description": "",
+  "description": "Playwright + TypeScript UI and API test automation portfolio",
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
@@ -16,7 +16,7 @@
     "url": "git+https://github.com/krishna-yadav-45/playwright-qa-portfolio.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Krishna Yadav",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
@@ -32,5 +32,6 @@
     "dotenv": "^18.0.10",
     "prettier": "^3.10.3",
     "zod": "^4.6.7"
-  }
+  },
+  "private": "true"
 }

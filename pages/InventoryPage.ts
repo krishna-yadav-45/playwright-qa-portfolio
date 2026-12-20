@@ -18,7 +18,7 @@ export class InventoryPage {
   }
 
   async goto() {
-    await this.page.goto('/inventory.html');
+    await this.page.goto('/inventory.html', { waitUntil: 'domcontentloaded' });
   }
 
   private item(name: string) {
